@@ -1,0 +1,1019 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+/* ------------- Navbar ------------- */
+.navbar {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    min-height: 60px;
+  }
+  
+  /* الصف العلوي */
+  .navbar-top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    padding: 5px 0;
+    position: relative;
+  }
+  
+  /* الشعار في المنتصف */
+  .logo {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .logo img {
+    height: 50px;
+  }
+  
+  /* زر البحث على اليسار */
+  .search-box {
+    padding: 30px 100px 0px 0px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  /* القسم الأيمن */
+  .nav-right {
+    padding: 20px 100px 0px 0px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .nav-right button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #d47fa6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    flex-shrink: 0; /* منع الأزرار من الانكماش */
+  }
+  
+  .nav-right button:hover {
+    background-color: #c06c93;
+  }
+  
+  /* القوائم بالأسفل */
+  .navbar-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .navbar-bottom ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+  }
+  
+  .navbar-bottom ul li {
+    display: inline;
+  }
+  
+  .navbar-bottom ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .navbar-bottom ul li a:hover {
+    color: #d47fa6;
+  }
+  
+  /* ------------- Hero Section ------------- */
+  .hero-section {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+  }
+  
+  .hero-text {
+    color: white;
+    max-width: 500px;
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+  
+  .home {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    /* أزلنا أي هوامش أو حشوات إضافية تفصل الـhome عن الأقسام التالية */
+    margin: 0;
+    padding: 0;
+  }
+  
+  .home-image {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+  
+  .text-content {
+    position: relative;
+    max-width: 600px;
+    margin-left: 70px;
+    color: white;
+    z-index: 2;
+    text-align: left;
+  }
+  
+  .text-content h2 {
+    margin-top: 200px; /* تحكم في المسافة من الأعلى داخل الـhome */
+    font-size: 80px;
+    margin-bottom: 5px;
+  }
+  
+  .text-content p {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+  
+  .bot1 {
+    border-radius: 25px;
+    width: 220px;
+    height: 50px;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+  }
+  
+  .bot1:hover {
+    background-color: gray;
+  }
+  
+  .text-content button {
+    width: 220px;
+    height: 50px;
+    padding: 10px 20px;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+  }
+  
+  .text-content button:hover {
+    background-color: gray;
+  }
+  
+  .text-content .bot1 {
+    width: 220px;
+    height: 50px;
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    border-radius: 25px; /* نصف دائرة على الجوانب */
+  }
+  
+  /* ------------- الأقسام العلوية الإضافية (مثال) ------------- */
+  .top-banner {
+    width: 100%;
+    height: 30px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* القسم الأول: خلفية سوداء، شعار على اليسار وزر على اليمين */
+  .top-banner.top-banner1 {
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 60px;
+  }
+  
+  .top-banner.top-banner1 .envato-logo {
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  
+  .top-banner.top-banner1 .buy-now-btn {
+    background-color: green;
+    color: #fff;
+    border: none;
+    padding: 5px 50px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 14px;
+  }
+  
+  .buy-now-btn {
+    margin: 100px;
+  }
+  
+  /* القسم الثاني: خلفية زهري، نص في المنتصف */
+  .top-banner.top-banner2 {
+    background-color: #ffc0cb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 60px;
+  }
+  
+  .top-banner.top-banner2 .promo-text {
+    color: #000;
+    font-size: 14px;
+    margin: 0;
+  }
+  
+  /* ------------- Section 1 ------------- */
+.section-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* إزالة الهوامش الخارجية ليتصل القسم بما قبله وما بعده */
+    margin: 0;
+    /* يمكنك جعل الـpadding صغيرًا أو إزالته كليًا */
+    padding: 0;
+    gap: 30px; /* مسافة بين النص والصورة داخليًا */
+  }
+  
+  /* الجزء الأيسر من القسم الأول */
+  .section-1-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 500px; /* تصغير العرض */
+    width: 100%;
+}
+
+  
+  .section-1-left h2 {
+    max-width: 200px;
+    font-size: 24px;
+    color: #d47fa6;
+    margin: 0;
+    padding-left:70px; /* إزاحة عن الحافة اليسرى */
+  }
+  
+  .section-1-left h1 {
+    width: 300px;
+    font-size: 36px;
+    margin: 0;
+    padding-left:50px; /* إزاحة عن الحافة اليسرى */
+  }
+  
+  .section-1-left p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    padding-left:70px; /* إزاحة عن الحافة اليسرى */
+  }
+  
+  .section-1-left button {
+    padding: 10px 20px;
+    background-color: rgb(245, 173, 197);
+    color: white ;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+    margin-left:70px; /* إزاحة عن الحافة اليسرى */
+  }
+  
+  /* الجزء الأيمن من القسم الأول */
+  .section-1-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .section-1-right img {
+    width: 80%;
+    border-radius: 10px;
+  }
+  
+  /* ------------- Section 2 ------------- */
+  .section-2 {
+    position: relative;
+    /* خلفية صورة */
+    background: url("./img06.png") no-repeat center center;
+    background-size: cover;
+    /* إزالة الهوامش الخارجية ليتصل القسم بما قبله وما بعده */
+    margin: 0;
+    padding: 0;
+    min-height: 600px; /* تحكم في ارتفاع القسم */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  /* عنوان القسم في المنتصف */
+  .section-2-title {
+    width: 30px; /* ملاحظة: هذه القيمة صغيرة جداً، تأكد مما تريده */
+    justify-content: center;
+    padding-right: 160px; /* تحقق إن كنت تحتاجه حقاً */
+    position: relative;
+    z-index: 2; 
+    font-size: 2.5rem;
+    color: #333;
+  }
+  .title {
+    text-align: center;
+    text-justify: cen;
+}
+
+  /* حاوية الصور (تعمل كطبقة خلف العنوان) */
+  .section-2-images {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+  
+  /* الصورة على اليسار */
+  .left-image {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5%;
+  }
+  
+  .left-image img {
+    width: 280px;
+    height: 420px;
+    border-radius: 0px 60px;
+  }
+  
+  /* الصورتان على اليمين */
+  .right-images {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .pic1 {
+    width: 200px;
+    border-radius: 60px 0px;
+  }
+  
+  .pic2 {
+    width: 150px;
+    border-radius: 0px 0px 100px 100px;
+    /* استخدم transform أو margin لإزاحة الصورة دون التأثير على الأخرى */
+    transform: translateX(-30px); /* مثلاً تحريك لليسار 30px */
+  }
+  /* ------------- Section 3 ------------- */
+.scroll-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 0; /* إزالة المسافة العلوية */
+}
+
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 10px;
+  width: 80%;
+  padding: 10px;
+  white-space: nowrap;
+  justify-content: center; /* لتوسيط العناصر داخل السلايدر */
+}
+
+.scroll-container img {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.scroll-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* تأكيد أن العنوان في القسم الثالث (SHOP BEST SELLERS) في المنتصف */
+.shop-section h6, .shop-section h2 {
+  text-align: center;
+  width: 100%;
+}
+
+/* التأكد من محاذاة العناوين في القسم الأول (Section 1) */
+.section-1-left h1, .section-1-left h2 {
+  text-align: center;
+}
+
+/* ------------- Section 4 ------------- */
+.section-4 {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.section-4-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-4-subtitle {
+  font-size: 24px;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.section-4-content {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.section-4-item {
+  width: 30%;
+  text-align: center;
+}
+
+.section-4-item img {
+  border-radius: 500px 500px 0px 0px;
+  width: 100%;
+  height: auto;
+}
+
+.section-4-item p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: black;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #000; /* خط أسود تحت النص */
+  display: inline-block; /* يجعل العرض بنفس طول النص */
+}
+/***************** section-5 ********************/
+.section-5 {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+  background: rgba(247, 227, 230, 0.5); /* لون زهري شفاف */
+
+}
+.section-5-right,
+.section-5-left {
+  flex: 1;
+  position: relative;
+}
+.section-5-right img,
+.section-5-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section-5-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.section-5-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: black;
+  z-index: 2;
+}
+
+.section-5-content h2 {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.section-5-content h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.shop-btn {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 50px;
+}
+
+.shop-btn:hover {
+  background-color: black;
+  color: white;
+}
+/*----------------.section-6--------------*/
+.section-6 {
+  padding: 40px 0;
+  text-align: center;
+}
+.section-6-content {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.section-6-item {
+  width: 30%;
+  text-align: center;
+}
+
+.section-6-item img {
+  width: 100%;
+  height: auto;
+}
+
+.section-6-item p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: black;
+  padding-bottom: 5px;
+  display: inline-block; /* يجعل العرض بنفس طول النص */
+}
+.product-info {
+  display: flex;
+  flex-direction: column; /* ترتيب العناصر عمودياً */
+  align-items: center; /* توسيط النصوص */
+  text-align: center;
+}
+
+.product-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px; /* مسافة صغيرة بين الاسم والسعر */
+}
+
+.product-price {
+  font-size: 16px;
+  color: #ff5733; /* لون السعر */
+}
+/*-------------- سيكشن 7-----------------*/
+.section-7 {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+.section-7-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-7-content {
+  position: absolute;
+  top: 50%;
+  left: 50%; 
+  transform: translate(0%, -70%); /* التعديل: بدلاً من -50% نجعلها -40% لتحريكه قليلاً لليمين */
+  text-align: center; /* محاذاة النص في المنتصف */
+  color: black;
+  max-width: 400px;
+}
+
+.section-7-title h2 {
+  color: #ff6699; /* لون وردي فاتح */
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-7-discount h3 {
+  color: #ff6699;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.section-7-summer h4 {
+  font-size: 32px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.section-7-description p {
+  font-size: 16px;
+  color: gray;
+}
+
+.shop-now-btn {
+  background-color: white;
+  color: black;
+  padding: 12px 24px;
+  border: none;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-now-btn:hover {
+  background-color: #ff6699;
+  color: white;
+}
+/**********************section-8*****************************/
+.section-8 {
+  position: relative;
+  width: 100%;
+  height: 800px;
+  overflow: hidden;
+}
+
+/* الخلفية العلوية */
+.top-background {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: url('\img38.png') no-repeat center top / cover;
+  z-index: 0;
+}
+
+/* نص العناوين في منتصف الخلفية العلوية */
+.top-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+  color: black;
+}
+
+/* الخلفية السفلية */
+.bottom-background {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 400px;
+  background: url('\img32.jpg') no-repeat center top / cover;
+  z-index: 0;
+  display: flex;
+  align-items: flex-end; /* يحاذي المحتوى للأسفل */
+  justify-content: center; /* يوسّط المحتوى أفقياً */
+  padding-bottom: 20px; /* مسافة اختيارية من الأسفل */
+}
+
+
+/* حاوية البطاقات مصفوفة في صف واحد */
+.fourcard {
+  position: absolute;
+  top: 400px;  /* نقطة التقاطع بين الخلفيتين */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: flex;
+  gap: 20px;  /* مسافة بين البطاقات */
+}
+
+/* تنسيق البطاقات الأساسية */
+.bridging-card {
+  background: #fff;
+  width: 200px;
+  height: 300px;  /* حجم ثابت */
+  padding: 20px;
+  margin-top: 180px;
+  margin-bottom: 0px;
+  border-radius: 60px 0px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* كلاس إضافي للبطاقات التي تريد نزولها قليلاً */
+.drop {
+  background: #fff;
+  width: 200px;  /* حجم ثابت */
+  padding: 20px;
+  border-radius: 0px 60px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;  
+  margin-top: 220px;
+  margin-bottom: 150px;
+}
+
+/* تنسيق الأيقونة داخل البطاقة */
+.icon img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+
+.bridging-card h4 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.bridging-card p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+}
+.Thank {
+  position: absolute;
+  bottom: 20px; /* يجعل النص في أسفل القسم */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  text-align: center;
+  color: white; /* غيّره حسب لون الخلفية */
+  font-size: 16px;
+  background: rgba(0, 0, 0, 0.5); /* إضافة خلفية شفافة إن لزم */
+  padding: 10px;
+  border-radius: 10px;
+}
+/**************.section-ten-ten************************/
+.two-cards-section {
+  margin: 5px;
+  height: 70vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 20px; 
+  margin-bottom: -20px; /* تقليل المسافة بالقوة */
+  padding-bottom: 0; 
+}
+.card {
+  position: relative;
+  width: 300px;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 20px;
+}
+.card.normal-state {
+  height: 300px;
+}
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s ease; 
+}
+.card.normal-state:hover img {
+  transform: scale(2);
+}
+.titles {
+  margin: 5px;
+  font-size: 10px;
+  background: #fff;
+  text-align: center;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+  transition: height 0.3s ease;
+  z-index: 1; /* يظهر فوق الصورة وتحت النص */
+}
+.card.normal-state:hover::before {
+  height: 100%;
+}
+
+.card.normal-state:hover .titles {
+  margin: 15px auto;  /* استخدام auto للمحاذاة الأفقية */
+  left: 0;
+  right: 0;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: none;
+  color: #fff;  /* تغيير لون النص للأبيض */
+  text-align: center;  /* لضمان بقاء النص في المنتصف */
+  z-index: 2;  /* لتكون العناوين فوق التدرج */
+}
+.card.hovered-state {
+  height: 400px;
+}
+.card.hovered-state img {
+  transform: scale(1.1);
+}
+.card.hovered-state::before {
+  height: 100%;
+}
+.card.hovered-state .titles {
+  margin: 20px auto;  /* استخدام auto للمحاذاة الأفقية */
+  left: 0;
+  right: 0;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: none;
+  color: #fff;
+  text-align: center;  /* لضمان بقاء النص في المنتصف */
+  z-index: 2;
+}
+/************************section-11 **************************/
+.visit-our-shop-section {
+  display: flex;
+  height: 60vh; /* تقليل الارتفاع */
+  background-color: #ffe0e8;
+  padding-bottom: 0;
+  margin-top: -150px; 
+
+}
+/* النصف الأيسر: يشغل 60% من العرض بحافة منحنية من اليمين */
+.left-half {
+  width: 60%;
+  position: relative;
+  border-top-right-radius: 300px;
+  border-bottom-right-radius: 300px;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+}
+
+/* الصورة الكبيرة */
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* الصورة الصغيرة (نصفها العلوي دائري) */
+.overlay-image {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  z-index: 1;
+}
+
+/* النصف الأيمن: معلومات ونصوص */
+.right-half {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  color: #333;
+}
+
+.right-half h5 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #999;
+}
+
+.right-half h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* جعل العنوان ومعلومات التواصل متجاورين */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  margin: 10px 0;
+}
+
+.left, .right {
+  width: 48%; /* تعديل العرض */
+}
+
+/* معلومات المتجر */
+.shop-address,
+.shop-contact,
+.shop-hours {
+  line-height: 1.6;
+}
+
+/* الروابط */
+.shop-contact a,
+.shop-address a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* وضع الزر بجانب ساعات العمل */
+.shop-hours-container {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* تباعد بين النص والزر */
+  margin-top: 10px;
+}
+
+/* تقليل عرض الزر */
+.view-map-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px; /* تقليل الحجم */
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  white-space: nowrap; /* لمنع كسر النص */
+}
+
+.view-map-btn:hover {
+  background-color: #333;
+}
+
+/****************************/
+.side-nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #ffc0cb; /* اللون الزهري البارد */
+  color: #ff1493; /* اللون الزهري الغامق للنصوص */
+  padding: 20px;
+  z-index: 900;
+}
+
+.side-nav .close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #ff1493;
+  float: right;
+  padding-top: 50px;
+}
+
+.side-nav ul {
+  list-style: none;
+  padding: 0;
+  padding-top: 50px;
+  padding-left: 20px;
+  margin-top: 40px; /* مسافة تحت زر الإغلاق */
+}
+
+.side-nav li {
+  margin: 20px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
